@@ -1,5 +1,7 @@
 # Gatsby Plugin Google Drive
 
+I built this plugin to pull my conference slides from Google Drive into Gatsby. [How I built my talks page](https://kevinaleman.com/creation-of-a-feature-showoff-my-talks/) covers the download step and how I generated a preview from each PDF.
+
 ## Inspired in
 [Gatsby-plugin-drive](https://github.com/fabe/gatsby-plugin-drive)
 
